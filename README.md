@@ -1,4 +1,4 @@
-# Modelos Ensemble en Machine Learning
+# Curso: Modelos Ensemble en Machine Learning
 
 Material del curso de **modelos ensemble** aplicado a ciencia de datos. Se estudian las técnicas de *Bagging*, *Boosting* y *Stacking*, junto con su aplicación en problemas de aprendizaje supervisado y no supervisado.
 
